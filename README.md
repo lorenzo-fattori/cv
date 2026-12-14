@@ -1,5 +1,5 @@
 # cv
-This repository contains my Curriculum Vitae, available in both Italian and English versions.
+This repository contains my CVs, available in both Italian and English versions.
 
 ### 📄 Versions
 
